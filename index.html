@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Prajwol Shrestha — BSc CSIT student, UI/UX designer, and video editor." />
+  <title>Prajwol Shrestha | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">PS<span class="accent">.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <canvas id="particles" class="particles-canvas"></canvas>
+      <div class="hero-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <p class="hero-greeting fade-in">Hello, I'm</p>
+        <h1 class="hero-name fade-in delay-1">
+          <span class="hero-name-text">Prajwol Shrestha</span>
+        </h1>
+        <p class="hero-tagline fade-in delay-2">
+          <span id="typedText"></span><span class="typed-cursor">|</span>
+        </p>
+        <p class="hero-desc fade-in delay-3">
+          Crafting digital experiences and visual stories from Hetauda, Nepal.
+        </p>
+        <div class="hero-actions fade-in delay-4">
+          <a href="#contact" class="btn btn-primary magnetic">
+            <span>Get in Touch</span>
+          </a>
+          <a href="#about" class="btn btn-outline magnetic">
+            <span>Learn More</span>
+          </a>
+        </div>
+        <div class="hero-badges fade-in delay-5">
+          <span class="hero-badge">UI/UX</span>
+          <span class="hero-badge">Video Editing</span>
+          <span class="hero-badge">Web Dev</span>
+          <span class="hero-badge">Design</span>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title">Who I Am</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card tilt-card">
+            <div class="about-avatar">
+              <div class="avatar-ring"></div>
+              <span>PS</span>
+            </div>
+            <div class="about-info">
+              <h3>Prajwol Shrestha</h3>
+              <p class="about-role">BSc CSIT Student</p>
+              <ul class="about-details">
+                <li class="reveal-item">
+                  <span class="detail-icon float-icon">🎂</span>
+                  <span>21 years old</span>
+                </li>
+                <li class="reveal-item">
+                  <span class="detail-icon float-icon">🎓</span>
+                  <span>Hetauda City College</span>
+                </li>
+                <li class="reveal-item">
+                  <span class="detail-icon float-icon">📍</span>
+                  <span>Hetauda, Nepal</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="about-text">
+            <p>
+              I'm a passionate <strong>BSc CSIT student</strong> at Hetauda City College with a creative drive
+              that goes beyond code. I blend technical knowledge with design thinking to build
+              meaningful digital products and compelling visual content.
+            </p>
+            <p>
+              From wireframing intuitive user interfaces to editing cinematic videos, I enjoy
+              turning ideas into polished, user-centered experiences. I'm always learning,
+              experimenting, and pushing my skills forward.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight tilt-card">
+                <span class="highlight-num">CSIT</span>
+                <span class="highlight-label">Degree Program</span>
+              </div>
+              <div class="highlight tilt-card">
+                <span class="highlight-num">UI/UX</span>
+                <span class="highlight-label">Design Focus</span>
+              </div>
+              <div class="highlight tilt-card">
+                <span class="highlight-num">Video</span>
+                <span class="highlight-label">Editing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Skills</span>
+          <h2 class="section-title">What I Do</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card tilt-card">
+            <div class="skill-icon bounce-icon">🎨</div>
+            <div class="skill-bar"><span style="--level: 90%"></span></div>
+            <h3>UI/UX Design</h3>
+            <p>Wireframing, prototyping, and designing clean, user-friendly interfaces with Figma.</p>
+            <div class="skill-tags">
+              <span>Figma</span>
+              <span>Prototyping</span>
+              <span>Wireframes</span>
+            </div>
+          </div>
+          <div class="skill-card tilt-card">
+            <div class="skill-icon bounce-icon">🎬</div>
+            <div class="skill-bar"><span style="--level: 85%"></span></div>
+            <h3>Video Editing</h3>
+            <p>Cutting, color grading, and producing engaging video content for social and personal projects.</p>
+            <div class="skill-tags">
+              <span>Premiere Pro</span>
+              <span>After Effects</span>
+              <span>Color Grading</span>
+            </div>
+          </div>
+          <div class="skill-card tilt-card">
+            <div class="skill-icon bounce-icon">💻</div>
+            <div class="skill-bar"><span style="--level: 75%"></span></div>
+            <h3>Web Development</h3>
+            <p>Building responsive websites with modern HTML, CSS, and JavaScript fundamentals.</p>
+            <div class="skill-tags">
+              <span>HTML/CSS</span>
+              <span>JavaScript</span>
+              <span>Responsive</span>
+            </div>
+          </div>
+          <div class="skill-card tilt-card">
+            <div class="skill-icon bounce-icon">🐍</div>
+            <div class="skill-bar"><span style="--level: 80%"></span></div>
+            <h3>Programming</h3>
+            <p>Writing clean, logical code in Python, C, and Java as part of my CSIT curriculum.</p>
+            <div class="skill-tags">
+              <span>Python</span>
+              <span>C / Java</span>
+              <span>DSA</span>
+            </div>
+          </div>
+          <div class="skill-card tilt-card">
+            <div class="skill-icon bounce-icon">🖼️</div>
+            <div class="skill-bar"><span style="--level: 78%"></span></div>
+            <h3>Graphic Design</h3>
+            <p>Creating posters, social media graphics, and brand visuals with a sharp eye for layout.</p>
+            <div class="skill-tags">
+              <span>Photoshop</span>
+              <span>Canva</span>
+              <span>Branding</span>
+            </div>
+          </div>
+          <div class="skill-card tilt-card">
+            <div class="skill-icon bounce-icon">🔧</div>
+            <div class="skill-bar"><span style="--level: 82%"></span></div>
+            <h3>Tools & Workflow</h3>
+            <p>Version control, collaboration, and staying organized across design and dev projects.</p>
+            <div class="skill-tags">
+              <span>Git</span>
+              <span>VS Code</span>
+              <span>Notion</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+        </div>
+        <div class="contact-wrapper">
+          <p class="contact-intro">
+            Have a project in mind or just want to say hello? I'd love to hear from you.
+            Drop me a message and I'll get back to you as soon as I can.
+          </p>
+          <div class="contact-cards">
+            <a href="mailto:prajwol.stha19@gmail.com" class="contact-card slide-card">
+              <div class="contact-card-icon pulse-icon">✉️</div>
+              <div>
+                <span class="contact-card-label">Email</span>
+                <span class="contact-card-value">prajwol.stha19@gmail.com</span>
+              </div>
+            </a>
+            <div class="contact-card slide-card">
+              <div class="contact-card-icon pulse-icon">🏫</div>
+              <div>
+                <span class="contact-card-label">College</span>
+                <span class="contact-card-value">Hetauda City College</span>
+              </div>
+            </div>
+            <div class="contact-card slide-card">
+              <div class="contact-card-icon pulse-icon">📍</div>
+              <div>
+                <span class="contact-card-label">Location</span>
+                <span class="contact-card-value">Hetauda, Nepal</span>
+              </div>
+            </div>
+          </div>
+          <a href="mailto:prajwol.stha19@gmail.com" class="btn btn-primary btn-large magnetic shimmer-btn">
+            <span>Send an Email</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Prajwol Shrestha. All rights reserved.</p>
+      <a href="#home" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
